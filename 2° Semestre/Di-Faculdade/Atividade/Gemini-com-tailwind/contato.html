@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Aurora Estética Avançada</title>
+  <meta name="description" content="Entre em contato com a equipe da Aurora Estética. Tire dúvidas ou agende seu procedimento pelo formulário, WhatsApp ou telefone.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      prefix: 'tw-',
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            aurora: {
+              rose: '#f43f5e',
+              purple: '#8b5cf6',
+              cyan: '#06b6d4',
+              dark: '#0f172a',
+              light: '#f8fafc'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tw-bg-slate-50 tw-text-slate-800">
+
+  <!-- NAVBAR COMPARTILHADA -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-custom py-3" aria-label="Navegação Principal">
+      <div class="container">
+        <a class="navbar-brand tw-flex tw-items-center tw-gap-2" href="index.html">
+          <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+          <span class="tw-font-extrabold tw-text-2xl text-gradient">Aurora<span class="tw-text-slate-700 tw-font-light">Estética</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAurora" aria-controls="navbarAurora" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarAurora">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 tw-gap-1 lg:tw-gap-4 tw-font-medium">
+            <li class="nav-item"><a class="nav-link px-3" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="sobre.html">A Clínica</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#tratamentos">Tratamentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#planos">Planos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="contato.html">Contato</a></li>
+          </ul>
+          <div class="d-flex align-items-center tw-gap-3">
+            <button class="btn btn-primary bg-gradient-aurora border-0 rounded-pill px-4 py-2 text-white tw-font-semibold shadow-sm" data-bs-toggle="modal" data-bs-target="#agendamentoModal">
+              <i class="fa-solid fa-calendar-check me-2"></i>Agendar Consulta
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HEADER HERO -->
+  <section class="tw-py-16 tw-bg-slate-900 tw-text-white text-center tw-relative tw-overflow-hidden">
+    <div class="container tw-relative tw-z-10 reveal-on-scroll">
+      <span class="badge bg-gradient-aurora tw-text-white tw-px-3 tw-py-2 tw-rounded-full tw-text-xs tw-font-bold tw-uppercase mb-3">
+        Fale Conosco
+      </span>
+      <h1 class="tw-text-4xl md:tw-text-5xl tw-font-extrabold mb-3">Canais de Atendimento</h1>
+      <p class="tw-text-slate-300 tw-max-w-2xl tw-mx-auto tw-text-lg">Estamos à disposição para atender suas dúvidas e realizar seus agendamentos.</p>
+    </div>
+  </section>
+
+  <!-- SEÇÃO FORMULÁRIO DE CONTATO + INFOS -->
+  <section class="tw-py-20 tw-bg-white">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- COLUNA ESQUERDA: INFOS & MAPA -->
+        <div class="col-lg-5 reveal-on-scroll">
+          <div class="tw-bg-slate-50 tw-p-8 tw-rounded-3xl tw-border tw-border-slate-200 tw-h-full">
+            <h2 class="tw-text-2xl tw-font-extrabold tw-text-slate-900 mb-4">Informações de Contato</h2>
+            <p class="tw-text-slate-600 tw-text-sm mb-5">Visite nossa unidade na Avenida Paulista ou entre em contato pelos nossos canais diretos.</p>
+
+            <div class="tw-space-y-4 mb-5">
+              <div class="tw-flex tw-items-start tw-gap-4">
+                <div class="tw-w-10 tw-h-10 tw-rounded-xl bg-gradient-aurora tw-text-white tw-flex tw-items-center tw-justify-center tw-flex-shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h3 class="tw-font-bold tw-text-base tw-text-slate-800 mb-0">Endereço</h3>
+                  <p class="tw-text-sm tw-text-slate-600 mb-0">Av. Paulista, 1500 - Conj. 1201<br>Bela Vista, São Paulo - SP, 01310-200</p>
+                </div>
+              </div>
+
+              <div class="tw-flex tw-items-start tw-gap-4">
+                <div class="tw-w-10 tw-h-10 tw-rounded-xl bg-gradient-aurora tw-text-white tw-flex tw-items-center tw-justify-center tw-flex-shrink-0">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <h3 class="tw-font-bold tw-text-base tw-text-slate-800 mb-0">Telefone / WhatsApp</h3>
+                  <p class="tw-text-sm tw-text-slate-600 mb-0">(11) 3288-9000 / (11) 99999-8888</p>
+                </div>
+              </div>
+
+              <div class="tw-flex tw-items-start tw-gap-4">
+                <div class="tw-w-10 tw-h-10 tw-rounded-xl bg-gradient-aurora tw-text-white tw-flex tw-items-center tw-justify-center tw-flex-shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h3 class="tw-font-bold tw-text-base tw-text-slate-800 mb-0">E-mail</h3>
+                  <p class="tw-text-sm tw-text-slate-600 mb-0">contato@auroraestetica.com.br</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CARD WHATSAPP DIRETO -->
+            <a href="https://wa.me/5511999998888" target="_blank" class="tw-flex tw-items-center tw-justify-center tw-gap-3 tw-bg-emerald-500 hover:tw-bg-emerald-600 tw-text-white tw-py-4 tw-rounded-2xl tw-font-bold tw-text-base text-decoration-none shadow-md tw-transition-colors">
+              <i class="fa-brands fa-whatsapp tw-text-2xl"></i> Conversar Direto no WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- COLUNA DIREITA: FORMULÁRIO COM VALIDAÇÃO -->
+        <div class="col-lg-7 reveal-on-scroll">
+          <div class="tw-bg-white tw-p-8 tw-rounded-3xl tw-border tw-border-slate-200 shadow-sm">
+            <h2 class="tw-text-2xl tw-font-extrabold tw-text-slate-900 mb-2">Envie uma Mensagem</h2>
+            <p class="tw-text-slate-600 tw-text-sm mb-4">Preencha o formulário abaixo com suas dúvidas ou solicitações.</p>
+
+            <form class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contatoNome" class="form-label tw-font-semibold tw-text-slate-700">Seu Nome *</label>
+                  <input type="text" class="form-control rounded-3 py-2" id="contatoNome" placeholder="Ex: Maria Silva" required>
+                  <div class="invalid-feedback">Por favor, insira seu nome completo.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contatoEmail" class="form-label tw-font-semibold tw-text-slate-700">Seu E-mail *</label>
+                  <input type="email" class="form-control rounded-3 py-2" id="contatoEmail" placeholder="nome@exemplo.com" required>
+                  <div class="invalid-feedback">Por favor, informe um e-mail válido.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contatoTelefone" class="form-label tw-font-semibold tw-text-slate-700">Telefone / WhatsApp *</label>
+                  <input type="tel" class="form-control rounded-3 py-2" id="contatoTelefone" placeholder="(11) 99999-9999" required>
+                  <div class="invalid-feedback">Informe um número de contato.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contatoAssunto" class="form-label tw-font-semibold tw-text-slate-700">Assunto</label>
+                  <select class="form-select rounded-3 py-2" id="contatoAssunto">
+                    <option value="Dúvidas Gerais">Dúvidas Gerais</option>
+                    <option value="Agendamento">Agendamento de Procedimento</option>
+                    <option value="Planos e Pacotes">Informações sobre Planos</option>
+                    <option value="Parcerias">Parcerias e Imprensa</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="contatoMensagem" class="form-label tw-font-semibold tw-text-slate-700">Mensagem *</label>
+                  <textarea class="form-control rounded-3" id="contatoMensagem" rows="5" placeholder="Como podemos ajudar você?" required></textarea>
+                  <div class="invalid-feedback">Escreva uma breve mensagem antes de enviar.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkTermos" required>
+                    <label class="form-check-label tw-text-xs tw-text-slate-600" for="checkTermos">
+                      Concordo em receber mensagens de atendimento da Aurora Estética via WhatsApp e e-mail.
+                    </label>
+                    <div class="invalid-feedback">Você precisa aceitar para prosseguir.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 tw-mt-4">
+                  <button type="submit" class="btn btn-primary bg-gradient-aurora border-0 rounded-pill px-5 py-3 tw-font-bold text-white shadow-lg hover:tw-scale-105 tw-transition-transform">
+                    <i class="fa-solid fa-paper-plane me-2"></i> Enviar Mensagem
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER COMPARTILHADO -->
+  <footer class="tw-bg-slate-900 tw-text-slate-400 tw-pt-16 tw-pb-8 border-top border-slate-800">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+          <a class="navbar-brand tw-flex tw-items-center tw-gap-2 mb-3" href="index.html">
+            <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+            <span class="tw-font-extrabold tw-text-2xl text-gradient">Aurora<span class="tw-text-white">Estética</span></span>
+          </a>
+          <p class="tw-text-sm tw-leading-relaxed tw-text-slate-400 mb-4">
+            Sua referência em procedimentos estéticos de alta tecnologia e cuidado integral.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Links Rápidos</h4>
+          <ul class="tw-list-none tw-p-0 tw-space-y-2 tw-text-sm">
+            <li><a href="index.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">Início</a></li>
+            <li><a href="sobre.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">A Clínica</a></li>
+            <li><a href="contato.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Horário</h4>
+          <p class="tw-text-sm mb-1">Seg - Sex: 08h às 20h</p>
+          <p class="tw-text-sm">Sáb: 08h às 16h</p>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Endereço</h4>
+          <p class="tw-text-sm"><i class="fa-solid fa-location-dot me-2 tw-text-rose-400"></i> Av. Paulista, 1500 - São Paulo SP</p>
+        </div>
+      </div>
+      <div class="tw-border-t tw-border-slate-800 tw-pt-6 text-center tw-text-xs">
+        <p class="mb-0">&copy; 2026 Aurora Estética. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE AGENDAMENTO -->
+  <div class="modal fade" id="agendamentoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content tw-rounded-3xl border-0 shadow-2xl">
+        <div class="modal-header bg-gradient-aurora text-white border-0 tw-p-6">
+          <h3 class="modal-title tw-font-extrabold tw-text-xl">Agendar Consulta</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body tw-p-6">
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label class="form-label tw-font-semibold">Nome Completo</label>
+              <input type="text" class="form-control rounded-3" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label tw-font-semibold">Telefone</label>
+              <input type="tel" class="form-control rounded-3" required>
+            </div>
+            <button type="submit" class="btn btn-primary bg-gradient-aurora border-0 rounded-pill w-100 py-3 tw-font-bold text-white">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

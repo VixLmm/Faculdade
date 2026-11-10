@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tratamentos faciais e corporais | Aurora Estética</title>
+  <meta name="description" content="Limpeza de pele, peeling, microagulhamento, bioestimulador, drenagem, radiofrequência e depilação a laser. Veja detalhes de cada tratamento.">
+  <meta name="theme-color" content="#C2185B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23C2185B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFB199'/%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Aurora Estética">
+  <meta property="og:title" content="Tratamentos faciais e corporais | Aurora Estética">
+  <meta property="og:description" content="Limpeza de pele, peeling, microagulhamento, bioestimulador, drenagem, radiofrequência e depilação a laser. Veja detalhes de cada tratamento.">
+  <meta property="og:image" content="https://placehold.co/1200x630/C2185B/FFFFFF/png?text=Aurora+Estetica">
+
+  <!-- Marca o documento como "com JS" antes de renderizar (usado pelas animações de entrada) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap">
+
+  <!-- Bootstrap 5.3: grid, navbar, carrossel, accordion, modal e formulários -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- CSS próprio: tokens da marca, tema do Bootstrap e animações -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tailwind (Play CDN v3) + configuração com prefixo tw-.
+       Não usa defer: a configuração precisa existir antes da primeira renderização. -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="js/tailwind-config.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky-top site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="tw-font-display tw-text-2xl tw-font-bold tw-text-aurora-900">Aurora <span class="tw-text-aurora-600">Estética</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="tratamentos.html">Tratamentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0 mb-3 mb-lg-0">
+              <a class="tw-inline-flex tw-items-center tw-gap-2 tw-rounded-full tw-bg-aurora-600 tw-px-5 tw-py-2.5 tw-text-sm tw-font-bold tw-text-white tw-no-underline tw-transition hover:tw-bg-aurora-700 hover:tw-text-white" href="contato.html">Agendar avaliação</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- ================= CABEÇALHO DA PÁGINA ================= -->
+    <section class="tw-relative tw-overflow-hidden tw-bg-aurora-50 tw-py-14 lg:tw-py-20" aria-labelledby="pagina-titulo">
+      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+      <div class="container tw-relative">
+        <nav aria-label="Trilha de navegação">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a class="tw-font-semibold tw-text-aurora-700" href="index.html">Início</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Tratamentos</li>
+          </ol>
+        </nav>
+        <h1 id="pagina-titulo" class="tw-mb-4 tw-max-w-3xl tw-font-display tw-text-4xl tw-font-bold tw-leading-tight tw-text-aurora-900 md:tw-text-5xl">Tratamentos para <span class="text-gradient">rosto e corpo</span></h1>
+        <p class="tw-mb-0 tw-max-w-2xl tw-text-lg tw-leading-relaxed tw-text-aurora-900/80">Conheça os procedimentos que oferecemos. Em todos eles, a indicação final acontece só depois da avaliação individual.</p>
+      </div>
+    </section>
+
+    <!-- ================= LISTA DE TRATAMENTOS ================= -->
+    <section class="tw-py-16 lg:tw-py-24" aria-labelledby="lista-titulo">
+      <div class="container">
+        <div class="tw-mb-10 tw-flex tw-flex-wrap tw-items-center tw-justify-between tw-gap-4">
+          <h2 id="lista-titulo" class="tw-mb-0 tw-font-display tw-text-3xl tw-font-bold">Escolha por área</h2>
+          <div class="tw-flex tw-flex-wrap tw-gap-2" role="group" aria-label="Filtrar tratamentos por área">
+            <button class="tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-100 aria-pressed:tw-bg-aurora-600 aria-pressed:tw-text-white" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-100 aria-pressed:tw-bg-aurora-600 aria-pressed:tw-text-white" type="button" data-filter="facial" aria-pressed="false">Facial</button>
+            <button class="tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-100 aria-pressed:tw-bg-aurora-600 aria-pressed:tw-text-white" type="button" data-filter="corporal" aria-pressed="false">Corporal</button>
+          </div>
+        </div>
+        <p id="filtroStatus" class="visually-hidden" aria-live="polite">Exibindo 9 tratamentos.</p>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE0EC/9C1149?text=Limpeza+de+pele" width="600" height="400" alt="Profissional realizando limpeza de pele em cliente deitada na maca" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-aurora-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-aurora-800">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Limpeza de pele profunda</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Remove impurezas, desobstrui poros e devolve o viço da pele, com protocolo adaptado ao seu tipo de pele.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="limpeza-de-pele">
+                  Ver detalhes <span class="visually-hidden">de Limpeza de pele profunda</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial" data-delay="100">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE8DF/C2410C?text=Peeling+quimico" width="600" height="400" alt="Aplicação de peeling químico com pincel no rosto" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-sunset-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-sunset-700">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Peeling químico</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Renova as camadas superficiais da pele e ajuda a uniformizar manchas, textura e marcas de acne.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="peeling-quimico">
+                  Ver detalhes <span class="visually-hidden">de Peeling químico</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial" data-delay="200">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/CCFBF1/0F766E?text=Microagulhamento" width="600" height="400" alt="Aparelho de microagulhamento sendo usado na bochecha" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-mint-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-mint-700">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Microagulhamento</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Estimula colágeno com microperfurações controladas. Indicado para cicatrizes de acne e poros dilatados.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="microagulhamento">
+                  Ver detalhes <span class="visually-hidden">de Microagulhamento</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE0EC/9C1149?text=Toxina+botulinica" width="600" height="400" alt="Médica marcando pontos de aplicação na testa de uma paciente" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-aurora-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-aurora-800">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Toxina botulínica</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Suaviza linhas de expressão preservando a naturalidade dos movimentos. Procedimento médico.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="toxina-botulinica">
+                  Ver detalhes <span class="visually-hidden">de Toxina botulínica</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial" data-delay="100">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE8DF/C2410C?text=Preenchimento" width="600" height="400" alt="Planejamento facial com marcações para preenchimento" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-sunset-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-sunset-700">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Preenchimento com ácido hialurônico</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Repõe volume e define contornos de lábios, olheiras e mandíbula de forma sutil. Procedimento médico.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="preenchimento">
+                  Ver detalhes <span class="visually-hidden">de Preenchimento com ácido hialurônico</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="facial" data-delay="200">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/CCFBF1/0F766E?text=Bioestimulador" width="600" height="400" alt="Aplicação de bioestimulador de colágeno na região do rosto" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-mint-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-mint-700">Facial</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Bioestimulador de colágeno</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Estimula a produção natural de colágeno para melhorar firmeza e qualidade da pele de forma gradual.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="bioestimulador">
+                  Ver detalhes <span class="visually-hidden">de Bioestimulador de colágeno</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="corporal">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE0EC/9C1149?text=Drenagem+linfatica" width="600" height="400" alt="Sessão de drenagem linfática nas pernas" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-aurora-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-aurora-800">Corporal</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Drenagem linfática</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Movimentos suaves que reduzem a retenção de líquidos e trazem sensação imediata de leveza.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="drenagem-linfatica">
+                  Ver detalhes <span class="visually-hidden">de Drenagem linfática</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="corporal" data-delay="100">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/FFE8DF/C2410C?text=Radiofrequencia" width="600" height="400" alt="Aparelho de radiofrequência sendo aplicado no abdômen" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-sunset-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-sunset-700">Corporal</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Radiofrequência corporal</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Aquecimento controlado que estimula colágeno e melhora a firmeza de abdômen, braços e coxas.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="radiofrequencia">
+                  Ver detalhes <span class="visually-hidden">de Radiofrequência corporal</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-category="corporal" data-delay="200">
+            <article class="hover-lift tw-flex tw-h-full tw-flex-col tw-overflow-hidden tw-rounded-3xl tw-bg-white tw-shadow-soft tw-transition hover:-tw-translate-y-1">
+              <img class="tw-block tw-h-56 tw-w-full tw-object-cover" src="https://placehold.co/600x400/CCFBF1/0F766E?text=Depilacao+a+laser" width="600" height="400" alt="Sessão de depilação a laser na perna, com óculos de proteção" loading="lazy">
+              <div class="tw-flex tw-flex-1 tw-flex-col tw-p-7">
+                <span class="tw-mb-3 tw-self-start tw-rounded-full tw-bg-mint-100 tw-px-3 tw-py-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-mint-700">Corporal</span>
+                <h3 class="tw-mb-2 tw-text-xl tw-font-bold">Depilação a laser</h3>
+                <p class="tw-mb-6 tw-flex-1 tw-text-aurora-900/80">Redução progressiva dos pelos com parâmetros ajustados ao seu tipo de pele. Para homens e mulheres.</p>
+                <button class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-self-start tw-rounded-full tw-border-2 tw-border-solid tw-border-aurora-600 tw-bg-white tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 tw-transition hover:tw-bg-aurora-600 hover:tw-text-white" type="button" data-bs-toggle="modal" data-bs-target="#modalTratamento" data-treatment="depilacao-laser">
+                  Ver detalhes <span class="visually-hidden">de Depilação a laser</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="tw-mt-12 tw-flex tw-gap-4 tw-rounded-3xl tw-bg-mint-100 tw-p-6 md:tw-p-8" aria-label="Aviso importante">
+          <span class="tw-grid tw-h-11 tw-w-11 tw-shrink-0 tw-place-items-center tw-rounded-full tw-bg-white tw-text-mint-700" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          </span>
+          <p class="tw-mb-0 tw-text-aurora-900">
+            <strong>Segurança em primeiro lugar.</strong> Procedimentos injetáveis são realizados somente pela nossa médica responsável. Gestantes, lactantes e pessoas com condições de saúde específicas devem informar na avaliação, pois alguns tratamentos são contraindicados.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CTA FINAL ================= -->
+    <section class="tw-pb-20 lg:tw-pb-28" aria-labelledby="cta-titulo">
+      <div class="container">
+        <div class="tw-relative tw-overflow-hidden tw-rounded-[2rem] tw-bg-aurora-900 tw-px-6 tw-py-14 tw-text-center md:tw-px-16 md:tw-py-20 reveal">
+          <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+          <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+          <div class="tw-relative">
+            <h2 id="cta-titulo" class="tw-mx-auto tw-mb-4 tw-max-w-2xl tw-font-display tw-text-3xl tw-font-bold tw-leading-tight tw-text-white md:tw-text-5xl">Ficou com alguma dúvida?</h2>
+            <p class="tw-mx-auto tw-mb-8 tw-max-w-xl tw-text-lg tw-text-aurora-100">Na avaliação sem custo, explicamos cada opção com calma e você decide sem pressão.</p>
+            <a class="tw-inline-flex tw-items-center tw-justify-center tw-gap-2 tw-rounded-full tw-bg-white tw-px-8 tw-py-4 tw-font-bold tw-text-aurora-800 tw-no-underline tw-transition hover:tw-bg-aurora-100 hover:tw-text-aurora-900" href="contato.html">
+              Agendar avaliação
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="tw-bg-aurora-900 tw-pt-16 tw-pb-8 tw-text-aurora-100">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 tw-no-underline" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="tw-font-display tw-text-2xl tw-font-bold tw-text-white">Aurora Estética</span>
+          </a>
+          <p class="tw-mt-4 tw-mb-0 tw-max-w-xs">Estética facial e corporal com avaliação individual, equipe habilitada e cuidado sem exageros.</p>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h2 class="tw-mb-4 tw-text-sm tw-font-bold tw-uppercase tw-tracking-widest tw-text-white">Navegação</h2>
+          <ul class="tw-m-0 tw-list-none tw-space-y-2 tw-p-0">
+            <li><a class="tw-text-aurora-100 tw-no-underline hover:tw-text-white hover:tw-underline" href="index.html">Início</a></li>
+            <li><a class="tw-text-aurora-100 tw-no-underline hover:tw-text-white hover:tw-underline" href="tratamentos.html">Tratamentos</a></li>
+            <li><a class="tw-text-aurora-100 tw-no-underline hover:tw-text-white hover:tw-underline" href="sobre.html">Sobre</a></li>
+            <li><a class="tw-text-aurora-100 tw-no-underline hover:tw-text-white hover:tw-underline" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <h2 class="tw-mb-4 tw-text-sm tw-font-bold tw-uppercase tw-tracking-widest tw-text-white">Contato</h2>
+          <address class="tw-m-0 tw-space-y-2 tw-not-italic">
+            <p class="tw-m-0">Rua das Acácias, 245 – Sala 3<br>Centro · Sua Cidade/UF</p>
+            <p class="tw-m-0"><a class="tw-text-aurora-100 hover:tw-text-white" href="tel:+550000000000">(00) 0000-0000</a></p>
+            <p class="tw-m-0"><a class="tw-break-all tw-text-aurora-100 hover:tw-text-white" href="mailto:contato@auroraestetica.com.br">contato@auroraestetica.com.br</a></p>
+          </address>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="tw-mb-4 tw-text-sm tw-font-bold tw-uppercase tw-tracking-widest tw-text-white">Horários</h2>
+          <p class="tw-mb-1">Seg. a sex.: 9h às 20h</p>
+          <p class="tw-mb-4">Sábado: 9h às 14h</p>
+          <a class="tw-inline-flex tw-items-center tw-gap-2 tw-text-aurora-100 tw-no-underline hover:tw-text-white" href="https://www.instagram.com/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            Instagram <span class="visually-hidden">(abre em nova aba)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="tw-mt-12 tw-border-0 tw-border-t tw-border-solid tw-border-white/15 tw-pt-6 tw-text-sm">
+        <p class="tw-mb-2">Responsável técnica: Dra. Camila Arantes · CRM/UF 000000 · RQE 00000</p>
+        <p class="tw-mb-2">Os resultados variam de pessoa para pessoa. Todo procedimento é indicado somente após avaliação individual.</p>
+        <p class="tw-mb-0">© <span data-year>2026</span> Aurora Estética. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Voltar ao topo da página">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ================= MODAL DE DETALHES (preenchido pelo main.js) ================= -->
+  <div class="modal fade" id="modalTratamento" tabindex="-1" aria-labelledby="modalTratamentoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="tw-mb-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-aurora-700" data-field="categoria">Facial</p>
+            <h2 id="modalTratamentoTitulo" class="tw-m-0 tw-font-display tw-text-2xl tw-font-bold">Tratamento</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <img class="tw-mb-6 tw-block tw-h-auto tw-w-full tw-rounded-2xl" data-field="imagem" src="https://placehold.co/800x500/FFE0EC/9C1149?text=Aurora+Estetica" width="800" height="500" alt="">
+          <p class="tw-mb-6 tw-text-lg tw-leading-relaxed" data-field="descricao"></p>
+          <dl class="tw-mb-0 tw-grid tw-gap-3 sm:tw-grid-cols-2">
+            <div class="tw-rounded-2xl tw-bg-aurora-50 tw-p-4">
+              <dt class="tw-text-sm tw-font-bold tw-text-aurora-700">Indicado para</dt>
+              <dd class="tw-m-0" data-field="indicacao"></dd>
+            </div>
+            <div class="tw-rounded-2xl tw-bg-aurora-50 tw-p-4">
+              <dt class="tw-text-sm tw-font-bold tw-text-aurora-700">Duração da sessão</dt>
+              <dd class="tw-m-0" data-field="duracao"></dd>
+            </div>
+            <div class="tw-rounded-2xl tw-bg-aurora-50 tw-p-4">
+              <dt class="tw-text-sm tw-font-bold tw-text-aurora-700">Número de sessões</dt>
+              <dd class="tw-m-0" data-field="sessoes"></dd>
+            </div>
+            <div class="tw-rounded-2xl tw-bg-aurora-50 tw-p-4">
+              <dt class="tw-text-sm tw-font-bold tw-text-aurora-700">Retorno às atividades</dt>
+              <dd class="tw-m-0" data-field="retorno"></dd>
+            </div>
+          </dl>
+          <p class="tw-mt-5 tw-mb-0 tw-text-sm tw-text-aurora-900/75">Informações gerais. Número de sessões, intervalo e cuidados são definidos na avaliação, conforme o seu caso.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="tw-rounded-full tw-border-0 tw-bg-transparent tw-px-5 tw-py-2.5 tw-font-bold tw-text-aurora-700 hover:tw-bg-aurora-50" data-bs-dismiss="modal">Fechar</button>
+          <a class="tw-inline-flex tw-items-center tw-gap-2 tw-rounded-full tw-bg-aurora-600 tw-px-6 tw-py-3 tw-font-bold tw-text-white tw-no-underline tw-transition hover:tw-bg-aurora-700 hover:tw-text-white" data-field="cta" href="contato.html">Agendar avaliação</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

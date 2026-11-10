@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Estética - Tratamentos de Alta Tecnologia e Beleza Natural</title>
+  <meta name="description" content="Clínica de estética avançada com tratamentos faciais, corporais e injetáveis. Tecnologia de ponta e protocolo personalizado na Aurora Estética.">
+  <meta property="og:title" content="Aurora Estética - Alta Tecnologia e Harmonização">
+  <meta property="og:description" content="Transforme sua autoestima com protocolos faciais e corporais exclusivos. Agende sua avaliação!">
+  <meta property="og:image" content="https://placehold.co/1200x630/f43f5e/ffffff?text=Aurora+Estetica">
+
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN v3 + Config com Prefixo tw- e Sem Preflight -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      prefix: 'tw-',
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            aurora: {
+              rose: '#f43f5e',
+              purple: '#8b5cf6',
+              cyan: '#06b6d4',
+              dark: '#0f172a',
+              light: '#f8fafc'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- CSS Próprio -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tw-bg-slate-50 tw-text-slate-800">
+
+  <!-- NAVBAR COMPARTILHADA (Bootstrap Navbar + Tailwind Layout) -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-custom py-3" aria-label="Navegação Principal">
+      <div class="container">
+        <a class="navbar-brand tw-flex tw-items-center tw-gap-2" href="index.html">
+          <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+          <span class="tw-font-extrabold tw-text-2xl text-gradient tw-tracking-tight">Aurora<span class="tw-text-slate-700 tw-font-light">Estética</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAurora" aria-controls="navbarAurora" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarAurora">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 tw-gap-1 lg:tw-gap-4 tw-font-medium">
+            <li class="nav-item"><a class="nav-link px-3" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="sobre.html">A Clínica</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#tratamentos">Tratamentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#planos">Planos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="contato.html">Contato</a></li>
+          </ul>
+          <div class="d-flex align-items-center tw-gap-3">
+            <button class="btn btn-primary bg-gradient-aurora border-0 rounded-pill px-4 py-2 text-white tw-font-semibold hover:tw-opacity-95 shadow-sm" data-bs-toggle="modal" data-bs-target="#agendamentoModal">
+              <i class="fa-solid fa-calendar-check me-2"></i>Agendar Consulta
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="tw-relative tw-py-16 md:tw-py-24 tw-overflow-hidden tw-bg-gradient-to-br tw-from-slate-900 tw-via-slate-800 tw-to-purple-950 tw-text-white">
+    <div class="tw-absolute -tw-top-24 -tw-right-24 tw-w-96 tw-h-96 tw-bg-rose-500/20 tw-rounded-full tw-blur-3xl tw-pointer-events-none"></div>
+    <div class="tw-absolute -tw-bottom-24 -tw-left-24 tw-w-96 tw-h-96 tw-bg-purple-500/20 tw-rounded-full tw-blur-3xl tw-pointer-events-none"></div>
+
+    <div class="container tw-relative tw-z-10">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6 reveal-on-scroll">
+          <span class="badge bg-gradient-aurora tw-text-white tw-px-3 tw-py-2 tw-rounded-full tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider mb-3">
+            <i class="fa-solid fa-sparkles me-1"></i> Excelência em Estética Avançada
+          </span>
+          <h1 class="tw-text-4xl md:tw-text-5xl lg:tw-text-6xl tw-font-extrabold tw-leading-tight tw-mb-6">
+            Realce sua beleza natural com <span class="text-gradient">tecnologia e sofisticação</span>
+          </h1>
+          <p class="tw-text-slate-300 tw-text-lg tw-mb-8 tw-leading-relaxed">
+            Protocolos integrados e personalizados para rejuvenescimento, harmonização e cuidados corporais. Resultados visíveis com máxima segurança médica.
+          </p>
+          <div class="tw-flex tw-flex-wrap tw-gap-4">
+            <button class="btn btn-primary bg-gradient-aurora border-0 rounded-pill px-4 py-3 tw-font-bold tw-text-base text-white shadow-lg hover:tw-scale-105 tw-transition-transform" data-bs-toggle="modal" data-bs-target="#agendamentoModal">
+              Agendar Avaliação Gratuita <i class="fa-solid fa-arrow-right ms-2"></i>
+            </button>
+            <a href="#tratamentos" class="btn btn-outline-light rounded-pill px-4 py-3 tw-font-semibold border-2 hover:tw-bg-white/10">
+              Ver Tratamentos
+            </a>
+          </div>
+          <div class="tw-mt-10 tw-pt-6 tw-border-t tw-border-slate-700/60 tw-grid tw-grid-cols-3 tw-gap-4 tw-text-center">
+            <div>
+              <p class="tw-text-2xl md:tw-text-3xl tw-font-extrabold tw-text-rose-400 mb-0">+5.000</p>
+              <p class="tw-text-xs tw-text-slate-400 mb-0">Clientes Satisfeitas</p>
+            </div>
+            <div>
+              <p class="tw-text-2xl md:tw-text-3xl tw-font-extrabold tw-text-purple-400 mb-0">12+</p>
+              <p class="tw-text-xs tw-text-slate-400 mb-0">Anos de Experiência</p>
+            </div>
+            <div>
+              <p class="tw-text-2xl md:tw-text-3xl tw-font-extrabold tw-text-cyan-400 mb-0">100%</p>
+              <p class="tw-text-xs tw-text-slate-400 mb-0">Segurança Médica</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal-on-scroll">
+          <div class="tw-relative tw-mx-auto tw-max-w-md lg:tw-max-w-none">
+            <div class="tw-absolute -tw-inset-2 tw-bg-gradient-to-r tw-from-rose-500 tw-to-purple-600 tw-rounded-3xl tw-blur-lg tw-opacity-30"></div>
+            <img src="https://placehold.co/600x700/e2e8f0/0f172a?text=Tratamento+Aurora+Estética" alt="Atendimento na Clínica Aurora Estética" class="img-fluid tw-relative tw-rounded-3xl tw-shadow-2xl tw-w-full tw-object-cover" loading="eager">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS / DIFERENCIAIS -->
+  <section class="tw-py-20 tw-bg-white">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-5 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900">Por que escolher a Aurora?</h2>
+        <p class="tw-text-slate-600 tw-text-base mt-2">Unimos atendimento humanizado às tecnologias dermato-funcionais mais avançadas do mercado global.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal-on-scroll">
+          <div class="tw-p-6 tw-bg-slate-50 tw-rounded-2xl card-glow tw-border tw-border-slate-100 tw-h-full">
+            <div class="tw-w-14 tw-h-14 tw-rounded-xl bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-text-2xl tw-mb-4">
+              <i class="fa-solid fa-user-doctor"></i>
+            </div>
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-800 mb-2">Corpo Médico Especializado</h3>
+            <p class="tw-text-slate-600 tw-text-sm leading-relaxed mb-0">Profissionais biomédicos e dermatologistas com certificação internacional e constante atualização.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal-on-scroll">
+          <div class="tw-p-6 tw-bg-slate-50 tw-rounded-2xl card-glow tw-border tw-border-slate-100 tw-h-full">
+            <div class="tw-w-14 tw-h-14 tw-rounded-xl bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-text-2xl tw-mb-4">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-800 mb-2">Tecnologia Premium</h3>
+            <p class="tw-text-slate-600 tw-text-sm leading-relaxed mb-0">Equipamentos originais aprovados pela Anvisa e FDA para resultados seguros e duradouros.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal-on-scroll">
+          <div class="tw-p-6 tw-bg-slate-50 tw-rounded-2xl card-glow tw-border tw-border-slate-100 tw-h-full">
+            <div class="tw-w-14 tw-h-14 tw-rounded-xl bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-text-2xl tw-mb-4">
+              <i class="fa-solid fa-clipboard-check"></i>
+            </div>
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-800 mb-2">Planos Customizados</h3>
+            <p class="tw-text-slate-600 tw-text-sm leading-relaxed mb-0">Sem tratamentos padronizados. Avaliamos a fundo suas necessidades anatômicas e de pele.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal-on-scroll">
+          <div class="tw-p-6 tw-bg-slate-50 tw-rounded-2xl card-glow tw-border tw-border-slate-100 tw-h-full">
+            <div class="tw-w-14 tw-h-14 tw-rounded-xl bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-text-2xl tw-mb-4">
+              <i class="fa-solid fa-couch"></i>
+            </div>
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-800 mb-2">Ambiente Exclusivo</h3>
+            <p class="tw-text-slate-600 tw-text-sm leading-relaxed mb-0">Estrutura VIP projetada para proporcionar máximo conforto, privacidade e relaxamento total.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO TRATAMENTOS / SERVIÇOS COM FILTRO -->
+  <section id="tratamentos" class="tw-py-20 tw-bg-slate-100">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-4 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900">Nossos Protocolos de Tratamento</h2>
+        <p class="tw-text-slate-600 tw-text-base mt-2">Escolha a categoria e descubra a solução ideal para o seu objetivo de beleza.</p>
+      </div>
+
+      <!-- BOTOES DE FILTRO (JS) -->
+      <div class="tw-flex tw-justify-center tw-flex-wrap tw-gap-2 mb-5 reveal-on-scroll">
+        <button class="filter-btn btn tw-bg-rose-500 tw-text-white tw-font-semibold rounded-pill px-4 py-2" data-filter="all">Todos</button>
+        <button class="filter-btn btn tw-bg-slate-200 tw-text-slate-700 tw-font-semibold rounded-pill px-4 py-2" data-filter="facial">Faciais</button>
+        <button class="filter-btn btn tw-bg-slate-200 tw-text-slate-700 tw-font-semibold rounded-pill px-4 py-2" data-filter="corporal">Corporais</button>
+        <button class="filter-btn btn tw-bg-slate-200 tw-text-slate-700 tw-font-semibold rounded-pill px-4 py-2" data-filter="injetaveis">Injetáveis</button>
+      </div>
+
+      <div class="row g-4" id="treatmentGrid">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="facial">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/fecdd3/881337?text=Limpeza+de+Pele+HD" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Limpeza de pele de alta definição" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-rose-500 tw-uppercase tracking-wider mb-1">Facial</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Limpeza de Pele HD Premium</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Higienização profunda com peeling de diamante, fototerapia LED e máscara calmante hidratante.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 1h 30min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Limpeza de Pele HD Premium">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="injetaveis">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/ddd6fe/4c1d95?text=Harmonização+Facial" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Harmonização facial com preenchedores" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-purple-500 tw-uppercase tracking-wider mb-1">Injetáveis</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Preenchimento Ácido Hialurônico</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Restauração do contorno facial, lábios e sulcos com produtos de alta durabilidade e pureza.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 1h 00min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Preenchimento Ácido Hialurônico">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="corporal">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/cff4fc/055160?text=Criolipólise+de+Contorno" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Tratamento de criolipólise corporal" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-cyan-500 tw-uppercase tracking-wider mb-1">Corporal</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Criolipólise de Alta Precisão</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Eliminação de gordura localizada por congelamento controlado com placas 360° sem dor.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 2h 00min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Criolipólise de Alta Precisão">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="injetaveis">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/fecdd3/881337?text=Toxina+Botulínica" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Aplicação de botox para rugas e marcas" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-purple-500 tw-uppercase tracking-wider mb-1">Injetáveis</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Toxina Botulínica Preventive</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Suavização de linhas de expressão na testa, pés de galinha e prevenção do envelhecimento precoce.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 45min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Toxina Botulínica Preventive">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="facial">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/ddd6fe/4c1d95?text=Bioestimulador+de+Colágeno" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Bioestimulador de colágeno facial" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-rose-500 tw-uppercase tracking-wider mb-1">Facial</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Bioestimulador de Colágeno</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Estímulo natural da firmeza cutânea reduzindo a flacidez facial e promovendo um efeito glow.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 1h 15min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Bioestimulador de Colágeno">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4 treatment-card reveal-on-scroll" data-category="corporal">
+          <div class="tw-bg-white tw-rounded-2xl tw-overflow-hidden shadow-sm card-glow tw-h-full tw-flex tw-flex-col">
+            <img src="https://placehold.co/600x400/cff4fc/055160?text=Drenagem+Linfática+VIP" class="img-fluid tw-w-full tw-h-48 tw-object-cover" alt="Drenagem linfática pós operatória ou relaxante" loading="lazy">
+            <div class="tw-p-6 tw-flex-grow-1 tw-flex tw-flex-col">
+              <span class="tw-text-xs tw-font-bold tw-text-cyan-500 tw-uppercase tracking-wider mb-1">Corporal</span>
+              <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-2">Drenagem Detox D-Tox</h3>
+              <p class="tw-text-slate-600 tw-text-sm tw-mb-4 tw-flex-grow-1">Técnica manual e aparatologia para retenção de líquidos, desintoxicação celular e melhora do contorno.</p>
+              <div class="tw-flex tw-items-center tw-justify-between border-top tw-pt-4">
+                <span class="tw-text-xs tw-text-slate-500"><i class="fa-regular fa-clock me-1"></i> 1h 00min</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill px-3 tw-font-semibold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Drenagem Detox D-Tox">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS E PREÇOS -->
+  <section id="planos" class="tw-py-20 tw-bg-white">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-5 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900">Planos e Pacientes Frequentes</h2>
+        <p class="tw-text-slate-600 tw-text-base mt-2">Escolha o programa de cuidados continuados com descontos e vantagens exclusivas.</p>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <!-- Plano 1 -->
+        <div class="col-lg-4 reveal-on-scroll">
+          <div class="tw-p-8 tw-bg-slate-50 tw-rounded-3xl tw-border tw-border-slate-200 shadow-sm text-center card-glow">
+            <h3 class="tw-text-2xl tw-font-bold tw-text-slate-800 mb-2">Glow Express</h3>
+            <p class="tw-text-slate-500 tw-text-sm mb-4">Manutenção mensal para pele impecável</p>
+            <div class="tw-text-4xl tw-font-extrabold tw-text-slate-900 mb-4">R$ 299<span class="tw-text-sm tw-text-slate-500 tw-font-normal">/mês</span></div>
+            <ul class="tw-list-none tw-p-0 tw-space-y-3 tw-text-sm tw-text-slate-600 mb-5 text-start">
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> 1 Limpeza de Pele Profunda/mês</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> 1 Hidratação LED Laser</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> 10% OFF em tratamentos injetáveis</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> Agendamento prioritário no app</li>
+            </ul>
+            <button class="btn btn-outline-danger rounded-pill w-100 py-3 tw-font-bold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Plano Glow Express">Assinar Glow Express</button>
+          </div>
+        </div>
+
+        <!-- Plano 2 Destaque -->
+        <div class="col-lg-4 reveal-on-scroll">
+          <div class="tw-p-8 tw-bg-slate-900 tw-text-white tw-rounded-3xl shadow-xl tw-border-2 tw-border-rose-500 tw-relative card-glow">
+            <span class="tw-absolute -tw-top-4 tw-left-1/2 -tw-translate-x-1/2 bg-gradient-aurora text-white tw-px-4 tw-py-1 tw-rounded-full tw-text-xs tw-font-bold uppercase tracking-wider shadow">
+              Mais Popular
+            </span>
+            <h3 class="tw-text-2xl tw-font-bold mb-2">Aurora Premium</h3>
+            <p class="tw-text-slate-400 tw-text-sm mb-4">Protocolo completo de rejuvenescimento</p>
+            <div class="tw-text-4xl tw-font-extrabold text-gradient mb-4">R$ 599<span class="tw-text-sm tw-text-slate-400 tw-font-normal">/mês</span></div>
+            <ul class="tw-list-none tw-p-0 tw-space-y-3 tw-text-sm tw-text-slate-300 mb-5 text-start">
+              <li><i class="fa-solid fa-check tw-text-rose-400 me-2"></i> Todos os benefícios do Glow Express</li>
+              <li><i class="fa-solid fa-check tw-text-rose-400 me-2"></i> 1 Drenagem Lymphatic Detox/mês</li>
+              <li><i class="fa-solid fa-check tw-text-rose-400 me-2"></i> 1 Aplicação Anual de Toxina Botulínica</li>
+              <li><i class="fa-solid fa-check tw-text-rose-400 me-2"></i> 20% OFF em preenchedores e bioestimuladores</li>
+              <li><i class="fa-solid fa-check tw-text-rose-400 me-2"></i> Kit Home Care Exclusivo Aurora</li>
+            </ul>
+            <button class="btn btn-primary bg-gradient-aurora border-0 rounded-pill w-100 py-3 tw-font-bold text-white shadow-lg" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Plano Aurora Premium">Quero o Plano Premium</button>
+          </div>
+        </div>
+
+        <!-- Plano 3 -->
+        <div class="col-lg-4 reveal-on-scroll">
+          <div class="tw-p-8 tw-bg-slate-50 tw-rounded-3xl tw-border tw-border-slate-200 shadow-sm text-center card-glow">
+            <h3 class="tw-text-2xl tw-font-bold tw-text-slate-800 mb-2">Diamond Luxe</h3>
+            <p class="tw-text-slate-500 tw-text-sm mb-4">Tratamento VIP ilimitado e alta performance</p>
+            <div class="tw-text-4xl tw-font-extrabold tw-text-slate-900 mb-4">R$ 1.199<span class="tw-text-sm tw-text-slate-500 tw-font-normal">/mês</span></div>
+            <ul class="tw-list-none tw-p-0 tw-space-y-3 tw-text-sm tw-text-slate-600 mb-5 text-start">
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> Acesso ilimitado a tratamentos de cabine</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> 2 Sessões de Criolipólise por ano</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> 2 Aplicações de Toxina Botulínica por ano</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> Atendimento com Dermatologista Chefe</li>
+              <li><i class="fa-solid fa-check tw-text-emerald-500 me-2"></i> Sala VIP e concierge de agendamento</li>
+            </ul>
+            <button class="btn btn-outline-danger rounded-pill w-100 py-3 tw-font-bold" data-bs-toggle="modal" data-bs-target="#agendamentoModal" data-service="Plano Diamond Luxe">Solicitar Experiência VIP</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS (Bootstrap Carousel) -->
+  <section id="depoimentos" class="tw-py-20 tw-bg-gradient-to-br tw-from-slate-900 tw-to-purple-950 tw-text-white">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-5 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold">Histórias Reais, Transformações Reais</h2>
+        <p class="tw-text-slate-300 tw-text-base mt-2">Veja o que nossas pacientes dizem sobre a experiência Aurora.</p>
+      </div>
+
+      <div id="carouselDepoimentos" class="carousel slide tw-max-w-3xl tw-mx-auto reveal-on-scroll" data-bs-ride="carousel">
+        <div class="carousel-inner tw-bg-white/10 tw-backdrop-blur-md tw-rounded-3xl tw-p-8 md:tw-p-12 tw-border tw-border-white/10">
+          
+          <div class="carousel-item active">
+            <div class="text-center">
+              <div class="tw-text-amber-400 tw-text-xl mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="tw-text-lg md:tw-text-xl tw-italic tw-leading-relaxed mb-4">
+                "Fiz minha harmonização facial na Aurora e o resultado superou todas as minhas expectativas! Ficou supersutil, elegante e sem aquele aspecto exagerado. O atendimento é maravilhoso!"
+              </p>
+              <div class="tw-flex tw-items-center tw-justify-center tw-gap-3">
+                <img src="https://placehold.co/80x80/f43f5e/ffffff?text=Camila" class="tw-w-12 tw-h-12 tw-rounded-full tw-object-cover" alt="Depoimento de Camila Rocha" loading="lazy">
+                <div class="text-start">
+                  <h4 class="tw-font-bold tw-text-base mb-0">Camila Rocha</h4>
+                  <span class="tw-text-xs tw-text-slate-400">Paciente há 2 anos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="text-center">
+              <div class="tw-text-amber-400 tw-text-xl mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="tw-text-lg md:tw-text-xl tw-italic tw-leading-relaxed mb-4">
+                "A limpeza de pele HD e os bioestimuladores mudaram completamente a textura da minha pele. O ambiente é extremamente limpo, moderno e aconchegante."
+              </p>
+              <div class="tw-flex tw-items-center tw-justify-center tw-gap-3">
+                <img src="https://placehold.co/80x80/8b5cf6/ffffff?text=Mariana" class="tw-w-12 tw-h-12 tw-rounded-full tw-object-cover" alt="Depoimento de Mariana Ferraz" loading="lazy">
+                <div class="text-start">
+                  <h4 class="tw-font-bold tw-text-base mb-0">Mariana Ferraz</h4>
+                  <span class="tw-text-xs tw-text-slate-400">Assinante Plano Premium</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="text-center">
+              <div class="tw-text-amber-400 tw-text-xl mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="tw-text-lg md:tw-text-xl tw-italic tw-leading-relaxed mb-4">
+                "Procurei a clínica para tratamento corporal pós-gestação e os resultados com a criolipólise foram incríveis! Profissionais atenciosas e extremamente qualificadas."
+              </p>
+              <div class="tw-flex tw-items-center tw-justify-center tw-gap-3">
+                <img src="https://placehold.co/80x80/06b6d4/ffffff?text=Juliana" class="tw-w-12 tw-h-12 tw-rounded-full tw-object-cover" alt="Depoimento de Juliana Martins" loading="lazy">
+                <div class="text-start">
+                  <h4 class="tw-font-bold tw-text-base mb-0">Juliana Martins</h4>
+                  <span class="tw-text-xs tw-text-slate-400">Paciente Corporal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (Bootstrap Accordion) -->
+  <section class="tw-py-20 tw-bg-slate-50">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-5 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900">Dúvidas Frequentes</h2>
+        <p class="tw-text-slate-600 tw-text-base mt-2">Tire suas dúvidas antes de realizar o seu agendamento.</p>
+      </div>
+
+      <div class="accordion accordion-flush tw-max-w-3xl tw-mx-auto shadow-sm tw-rounded-2xl tw-overflow-hidden border reveal-on-scroll" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button fw-bold tw-py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              Como funciona a primeira avaliação na Aurora Estética?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+            <div class="accordion-body tw-text-slate-600 tw-leading-relaxed">
+              Na sua primeira consulta, realizamos um diagnóstico facial/corporal completo utilizando inteligência dermocosmética. Analisamos elasticidade, hidratação e simetria para indicar exatamente o protocolo adequado, sem exageros.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed fw-bold tw-py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              Os procedimentos exigem tempo de repouso?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+            <div class="accordion-body tw-text-slate-600 tw-leading-relaxed">
+              A maioria dos nossos tratamentos (como toxina botulínica, limpeza de pele e drenagens) permite o retorno imediato às suas atividades diárias. Em procedimentos mais profundos, orientamos todos os cuidados pós-sessão detalhadamente.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed fw-bold tw-py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              Quais são as formas de pagamento aceitas?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+            <div class="accordion-body tw-text-slate-600 tw-leading-relaxed">
+              Aceitamos cartões de crédito em até 12x, PIX, débito e oferecemos planos de assinatura mensal recorrente com descontos especiais sem comprometer o limite do seu cartão.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="tw-py-16 bg-gradient-aurora tw-text-white text-center tw-relative tw-overflow-hidden">
+    <div class="container tw-relative tw-z-10 reveal-on-scroll">
+      <h2 class="tw-text-3xl md:tw-text-5xl tw-font-extrabold mb-3">Pronta para transformar a sua pele?</h2>
+      <p class="tw-text-white/90 tw-text-lg tw-max-w-xl tw-mx-auto mb-4">Agende hoje mesmo sua avaliação personalizada com nosso corpo docente de especialistas.</p>
+      <button class="btn btn-light rounded-pill px-5 py-3 tw-font-extrabold tw-text-rose-600 shadow-xl hover:tw-scale-105 tw-transition-transform" data-bs-toggle="modal" data-bs-target="#agendamentoModal">
+        <i class="fa-solid fa-calendar-check me-2"></i> Agendar Agora pelo WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER COMPARTILHADO -->
+  <footer class="tw-bg-slate-900 tw-text-slate-400 tw-pt-16 tw-pb-8 border-top border-slate-800">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+          <a class="navbar-brand tw-flex tw-items-center tw-gap-2 mb-3" href="index.html">
+            <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+            <span class="tw-font-extrabold tw-text-2xl text-gradient">Aurora<span class="tw-text-white">Estética</span></span>
+          </a>
+          <p class="tw-text-sm tw-leading-relaxed tw-text-slate-400 mb-4">
+            Sua referência em procedimentos estéticos de alta tecnologia, harmonização e cuidado integral com o corpo e a pele.
+          </p>
+          <div class="tw-flex tw-gap-3">
+            <a href="#" class="tw-w-10 tw-h-10 tw-rounded-full tw-bg-slate-800 tw-text-slate-300 hover:tw-text-white hover:tw-bg-rose-500 tw-flex tw-items-center tw-justify-center tw-transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="tw-w-10 tw-h-10 tw-rounded-full tw-bg-slate-800 tw-text-slate-300 hover:tw-text-white hover:tw-bg-rose-500 tw-flex tw-items-center tw-justify-center tw-transition-colors" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="tw-w-10 tw-h-10 tw-rounded-full tw-bg-slate-800 tw-text-slate-300 hover:tw-text-white hover:tw-bg-rose-500 tw-flex tw-items-center tw-justify-center tw-transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Links Rápidos</h4>
+          <ul class="tw-list-none tw-p-0 tw-space-y-2 tw-text-sm">
+            <li><a href="index.html" class="tw-text-slate-400 hover:tw-text-rose-400 tw-transition-colors text-decoration-none">Início</a></li>
+            <li><a href="sobre.html" class="tw-text-slate-400 hover:tw-text-rose-400 tw-transition-colors text-decoration-none">A Clínica</a></li>
+            <li><a href="#tratamentos" class="tw-text-slate-400 hover:tw-text-rose-400 tw-transition-colors text-decoration-none">Tratamentos</a></li>
+            <li><a href="#planos" class="tw-text-slate-400 hover:tw-text-rose-400 tw-transition-colors text-decoration-none">Planos</a></li>
+            <li><a href="contato.html" class="tw-text-slate-400 hover:tw-text-rose-400 tw-transition-colors text-decoration-none">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Horário de Atendimento</h4>
+          <ul class="tw-list-none tw-p-0 tw-space-y-2 tw-text-sm">
+            <li>Segunda a Sexta: 08h às 20h</li>
+            <li>Sábados: 08h às 16h</li>
+            <li>Domingos e Feriados: Fechado</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Localização</h4>
+          <p class="tw-text-sm mb-2"><i class="fa-solid fa-location-dot me-2 tw-text-rose-400"></i> Av. Paulista, 1500 - Bela Vista, São Paulo - SP</p>
+          <p class="tw-text-sm mb-2"><i class="fa-solid fa-phone me-2 tw-text-rose-400"></i> (11) 3288-9000</p>
+          <p class="tw-text-sm"><i class="fa-solid fa-envelope me-2 tw-text-rose-400"></i> contato@auroraestetica.com.br</p>
+        </div>
+      </div>
+
+      <div class="tw-border-t tw-border-slate-800 tw-pt-6 text-center tw-text-xs">
+        <p class="mb-0">&copy; 2026 Aurora Estética. Todos os direitos reservados. Projeto criado para alta performance web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <a href="#" id="backToTop" class="bg-gradient-aurora text-white" aria-label="Voltar ao topo da página">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- MODAL DE AGENDAMENTO (Bootstrap Modal) -->
+  <div class="modal fade" id="agendamentoModal" tabindex="-1" aria-labelledby="agendamentoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content tw-rounded-3xl border-0 shadow-2xl tw-overflow-hidden">
+        <div class="modal-header bg-gradient-aurora text-white border-0 tw-p-6">
+          <div>
+            <h3 class="modal-title tw-font-extrabold tw-text-xl" id="agendamentoModalLabel">Agendar Avaliação</h3>
+            <p class="tw-text-xs tw-text-white/80 mb-0">Preencha os dados abaixo para confirmar seu horário.</p>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body tw-p-6">
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="modalNome" class="form-label tw-font-semibold tw-text-slate-700">Nome Completo</label>
+              <input type="text" class="form-control rounded-3" id="modalNome" placeholder="Digite seu nome completo" required>
+              <div class="invalid-feedback">Por favor, informe seu nome completo.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="modalTelefone" class="form-label tw-font-semibold tw-text-slate-700">WhatsApp / Telefone</label>
+              <input type="tel" class="form-control rounded-3" id="modalTelefone" placeholder="(11) 99999-9999" required>
+              <div class="invalid-feedback">Informe um telefone celular válido com DDD.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="modalServiceSelect" class="form-label tw-font-semibold tw-text-slate-700">Serviço de Interesse</label>
+              <select class="form-select rounded-3" id="modalServiceSelect" required>
+                <option value="" selected disabled>Selecione um tratamento...</option>
+                <option value="Limpeza de Pele HD Premium">Limpeza de Pele HD Premium</option>
+                <option value="Preenchimento Ácido Hialurônico">Preenchimento Ácido Hialurônico</option>
+                <option value="Criolipólise de Alta Precisão">Criolipólise de Alta Precisão</option>
+                <option value="Toxina Botulínica Preventive">Toxina Botulínica Preventive</option>
+                <option value="Bioestimulador de Colágeno">Bioestimulador de Colágeno</option>
+                <option value="Drenagem Detox D-Tox">Drenagem Detox D-Tox</option>
+                <option value="Plano Glow Express">Plano Glow Express</option>
+                <option value="Plano Aurora Premium">Plano Aurora Premium</option>
+                <option value="Plano Diamond Luxe">Plano Diamond Luxe</option>
+              </select>
+              <div class="invalid-feedback">Por favor, escolha um serviço de interesse.</div>
+            </div>
+
+            <div class="mb-4">
+              <label for="modalPeriodo" class="form-label tw-font-semibold tw-text-slate-700">Melhor Período</label>
+              <select class="form-select rounded-3" id="modalPeriodo" required>
+                <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
+                <option value="Tarde (12h às 18h)">Tarde (12h às 18h)</option>
+                <option value="Noite (18h às 20h)">Noite (18h às 20h)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary bg-gradient-aurora border-0 rounded-pill w-100 py-3 tw-font-bold text-white shadow-md">
+              Confirmar Pré-Agendamento
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

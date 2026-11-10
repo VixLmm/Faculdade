@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato e agendamento | Aurora Estética</title>
+  <meta name="description" content="Agende sua avaliação na Aurora Estética. Preencha o formulário ou fale com nossa equipe por telefone e e-mail.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Contato e agendamento | Aurora Estética">
+  <meta property="og:description" content="Agende sua avaliação com a equipe da Aurora Estética.">
+  <meta property="og:image" content="https://placehold.co/1200x630/5b2a86/ffffff?text=Aurora+Est%C3%A9tica">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Aurora Estética, página inicial">Aurora<span>.</span></a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav__link" href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Modo escuro"><span aria-hidden="true">◐</span></button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="nav-toggle__bar"></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero" aria-labelledby="contato-titulo">
+      <div class="container">
+        <p class="eyebrow">Contato</p>
+        <h1 id="contato-titulo">Agende sua avaliação</h1>
+        <p>Conte o que você deseja e retornaremos em até 1 dia útil.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="form" id="form-contato" novalidate>
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="nome-erro" aria-invalid="false">
+            <p class="field__error" id="nome-erro" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-erro" aria-invalid="false">
+            <p class="field__error" id="email-erro" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone com DDD</label>
+            <input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 91234-5678" required aria-describedby="telefone-erro" aria-invalid="false">
+            <p class="field__error" id="telefone-erro" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required aria-describedby="mensagem-erro" aria-invalid="false"></textarea>
+            <p class="field__error" id="mensagem-erro" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensagem</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="info-card" aria-labelledby="info-titulo">
+          <h2 id="info-titulo">Outras formas de contato</h2>
+          <p><strong>Endereço</strong><br>Rua das Camélias, 250, sala 304</p>
+          <p><strong>Telefone</strong><br>(11) 4000-1234</p>
+          <p><strong>E-mail</strong><br><a href="mailto:contato@aurora.example">contato@aurora.example</a></p>
+          <p><strong>Horário</strong><br>Seg. a sex., 9h às 19h<br>Sáb., 9h às 14h</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="logo">Aurora<span>.</span></p>
+        <p>Estética avançada com segurança, ciência e acolhimento.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h2 class="footer__title">Navegação</h2>
+        <ul class="footer__list" style="list-style:none;padding:0">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title">Contato</h2>
+        <address>Rua das Camélias, 250, sala 304<br>(11) 4000-1234<br><a href="mailto:contato@aurora.example">contato@aurora.example</a></address>
+      </div>
+    </div>
+    <p class="container footer__copy">© <span data-year>2026</span> Aurora Estética. Site ilustrativo.</p>
+  </footer>
+
+  <button class="icon-btn back-to-top" type="button" aria-label="Voltar ao topo" hidden><span aria-hidden="true">↑</span></button>
+</body>
+</html>

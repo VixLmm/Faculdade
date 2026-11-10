@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós - Aurora Estética Avançada</title>
+  <meta name="description" content="Conheça a história, missão e o corpo clínico altamente qualificado da clínica Aurora Estética.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      prefix: 'tw-',
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            aurora: {
+              rose: '#f43f5e',
+              purple: '#8b5cf6',
+              cyan: '#06b6d4',
+              dark: '#0f172a',
+              light: '#f8fafc'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tw-bg-slate-50 tw-text-slate-800">
+
+  <!-- NAVBAR COMPARTILHADA -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-custom py-3" aria-label="Navegação Principal">
+      <div class="container">
+        <a class="navbar-brand tw-flex tw-items-center tw-gap-2" href="index.html">
+          <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+          <span class="tw-font-extrabold tw-text-2xl text-gradient">Aurora<span class="tw-text-slate-700 tw-font-light">Estética</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAurora" aria-controls="navbarAurora" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarAurora">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 tw-gap-1 lg:tw-gap-4 tw-font-medium">
+            <li class="nav-item"><a class="nav-link px-3" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="sobre.html">A Clínica</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#tratamentos">Tratamentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#planos">Planos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="index.html#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="contato.html">Contato</a></li>
+          </ul>
+          <div class="d-flex align-items-center tw-gap-3">
+            <button class="btn btn-primary bg-gradient-aurora border-0 rounded-pill px-4 py-2 text-white tw-font-semibold shadow-sm" data-bs-toggle="modal" data-bs-target="#agendamentoModal">
+              <i class="fa-solid fa-calendar-check me-2"></i>Agendar Consulta
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HEADER HERO -->
+  <section class="tw-py-16 tw-bg-slate-900 tw-text-white text-center tw-relative tw-overflow-hidden">
+    <div class="container tw-relative tw-z-10 reveal-on-scroll">
+      <span class="badge bg-gradient-aurora tw-text-white tw-px-3 tw-py-2 tw-rounded-full tw-text-xs tw-font-bold tw-uppercase mb-3">
+        Quem Somos
+      </span>
+      <h1 class="tw-text-4xl md:tw-text-5xl tw-font-extrabold mb-3">Conheça a Aurora Estética</h1>
+      <p class="tw-text-slate-300 tw-max-w-2xl tw-mx-auto tw-text-lg">Tradição em cuidar da beleza com base científica, acolhimento e inovação contínua.</p>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA E MISSAO -->
+  <section class="tw-py-20 tw-bg-white">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6 reveal-on-scroll">
+          <span class="tw-text-rose-500 tw-font-bold tw-text-sm uppercase tracking-wider">Nossa Trajetória</span>
+          <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900 mt-1 mb-4">Pioneirismo em estética dermato-funcional e harmonização</h2>
+          <p class="tw-text-slate-600 tw-leading-relaxed mb-4">
+            Fundada em 2014, a Aurora Estética nasceu com a missão de transformar a percepção de tratamentos estéticos. Acreditamos que a verdadeira beleza surge do equilíbrio e do respeito aos traços anatômicos individuais de cada paciente.
+          </p>
+          <p class="tw-text-slate-600 tw-leading-relaxed mb-4">
+            Em mais de uma década de atuação, já realizamos mais de 15.000 procedimentos com índice superior a 99% de satisfação. Nossa equipe participa anualmente de congressos em Paris, Seul e Nova York para trazer em primeira mão as melhores inovações globais.
+          </p>
+          <div class="row g-3 tw-mt-4">
+            <div class="col-6">
+              <div class="tw-p-4 tw-bg-slate-50 tw-rounded-2xl tw-border border-slate-100">
+                <i class="fa-solid fa-bullseye tw-text-2xl tw-text-rose-500 mb-2"></i>
+                <h3 class="tw-font-bold tw-text-base tw-text-slate-800">Missão</h3>
+                <p class="tw-text-xs tw-text-slate-600 mb-0">Promover saúde da pele e autoestima através de protocolos seguros e tecnologia de ponta.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="tw-p-4 tw-bg-slate-50 tw-rounded-2xl tw-border border-slate-100">
+                <i class="fa-solid fa-gem tw-text-2xl tw-text-purple-500 mb-2"></i>
+                <h3 class="tw-font-bold tw-text-base tw-text-slate-800">Visão</h3>
+                <p class="tw-text-xs tw-text-slate-600 mb-0">Ser a clínica referência nacional em tratamentos não invasivos com excelência médica.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal-on-scroll">
+          <div class="tw-relative">
+            <img src="https://placehold.co/600x650/fecdd3/881337?text=Estrutura+Aurora+Estética" class="img-fluid tw-rounded-3xl shadow-xl tw-w-full" alt="Instalações da Aurora Estética">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSSA EQUIPE -->
+  <section class="tw-py-20 tw-bg-slate-100">
+    <div class="container">
+      <div class="text-center tw-max-w-2xl tw-mx-auto mb-5 reveal-on-scroll">
+        <h2 class="tw-text-3xl md:tw-text-4xl tw-font-extrabold tw-text-slate-900">Especialistas Responsáveis</h2>
+        <p class="tw-text-slate-600 tw-text-base mt-2">Conheça os profissionais que cuidam da sua transformação.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Membro 1 -->
+        <div class="col-md-4 reveal-on-scroll">
+          <div class="tw-bg-white tw-rounded-3xl tw-overflow-hidden shadow-sm card-glow text-center tw-p-6">
+            <img src="https://placehold.co/300x300/f43f5e/ffffff?text=Dra.+Vanessa" class="tw-w-32 tw-h-32 tw-rounded-full mx-auto tw-object-cover tw-border-4 tw-border-rose-100 mb-4" alt="Dra. Vanessa Ramos">
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-1">Dra. Vanessa Ramos</h3>
+            <p class="tw-text-xs tw-font-semibold tw-text-rose-500 uppercase tracking-wider mb-3">Dermatologista Chefe (CRM 145.892)</p>
+            <p class="tw-text-slate-600 tw-text-sm mb-4">Especialista pela Sociedade Brasileira de Dermatologia com foco em laser avançado e bioestimuladores.</p>
+            <div class="tw-flex tw-justify-center tw-gap-3">
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Membro 2 -->
+        <div class="col-md-4 reveal-on-scroll">
+          <div class="tw-bg-white tw-rounded-3xl tw-overflow-hidden shadow-sm card-glow text-center tw-p-6">
+            <img src="https://placehold.co/300x300/8b5cf6/ffffff?text=Dra.+Camilla" class="tw-w-32 tw-h-32 tw-rounded-full mx-auto tw-object-cover tw-border-4 tw-border-purple-100 mb-4" alt="Dra. Camilla Duarte">
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-1">Dra. Camilla Duarte</h3>
+            <p class="tw-text-xs tw-font-semibold tw-text-purple-500 uppercase tracking-wider mb-3">Biomédica Esteta (CRBM 34.120)</p>
+            <p class="tw-text-slate-600 tw-text-sm mb-4">Mestre em harmonização orofacial e procedimentos injetáveis preenchedores.</p>
+            <div class="tw-flex tw-justify-center tw-gap-3">
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Membro 3 -->
+        <div class="col-md-4 reveal-on-scroll">
+          <div class="tw-bg-white tw-rounded-3xl tw-overflow-hidden shadow-sm card-glow text-center tw-p-6">
+            <img src="https://placehold.co/300x300/06b6d4/ffffff?text=Dr.+Lucas" class="tw-w-32 tw-h-32 tw-rounded-full mx-auto tw-object-cover tw-border-4 tw-border-cyan-100 mb-4" alt="Dr. Lucas Silva">
+            <h3 class="tw-text-xl tw-font-bold tw-text-slate-900 mb-1">Dr. Lucas Silva</h3>
+            <p class="tw-text-xs tw-font-semibold tw-text-cyan-500 uppercase tracking-wider mb-3">Fisioterapeuta Dermato-Funcional</p>
+            <p class="tw-text-slate-600 tw-text-sm mb-4">Referência em tecnologias corporais, criolipólise de alta precisão e pós-operatório.</p>
+            <div class="tw-flex tw-justify-center tw-gap-3">
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-100 tw-text-slate-600 hover:tw-bg-rose-500 hover:tw-text-white tw-flex tw-items-center tw-justify-center tw-transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER COMPARTILHADO -->
+  <footer class="tw-bg-slate-900 tw-text-slate-400 tw-pt-16 tw-pb-8 border-top border-slate-800">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+          <a class="navbar-brand tw-flex tw-items-center tw-gap-2 mb-3" href="index.html">
+            <span class="tw-w-10 tw-h-10 tw-rounded-full bg-gradient-aurora tw-flex tw-items-center tw-justify-center tw-text-white tw-font-bold tw-text-xl shadow-sm">A</span>
+            <span class="tw-font-extrabold tw-text-2xl text-gradient">Aurora<span class="tw-text-white">Estética</span></span>
+          </a>
+          <p class="tw-text-sm tw-leading-relaxed tw-text-slate-400 mb-4">
+            Sua referência em procedimentos estéticos de alta tecnologia e cuidado integral.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Links Rápidos</h4>
+          <ul class="tw-list-none tw-p-0 tw-space-y-2 tw-text-sm">
+            <li><a href="index.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">Início</a></li>
+            <li><a href="sobre.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">A Clínica</a></li>
+            <li><a href="contato.html" class="tw-text-slate-400 hover:tw-text-rose-400 text-decoration-none">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Horário</h4>
+          <p class="tw-text-sm mb-1">Seg - Sex: 08h às 20h</p>
+          <p class="tw-text-sm">Sáb: 08h às 16h</p>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="tw-text-white tw-font-bold tw-text-base mb-3">Endereço</h4>
+          <p class="tw-text-sm"><i class="fa-solid fa-location-dot me-2 tw-text-rose-400"></i> Av. Paulista, 1500 - São Paulo SP</p>
+        </div>
+      </div>
+      <div class="tw-border-t tw-border-slate-800 tw-pt-6 text-center tw-text-xs">
+        <p class="mb-0">&copy; 2026 Aurora Estética. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE AGENDAMENTO -->
+  <div class="modal fade" id="agendamentoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content tw-rounded-3xl border-0 shadow-2xl">
+        <div class="modal-header bg-gradient-aurora text-white border-0 tw-p-6">
+          <h3 class="modal-title tw-font-extrabold tw-text-xl">Agendar Consulta</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body tw-p-6">
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label class="form-label tw-font-semibold">Nome Completo</label>
+              <input type="text" class="form-control rounded-3" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label tw-font-semibold">Telefone</label>
+              <input type="tel" class="form-control rounded-3" required>
+            </div>
+            <button type="submit" class="btn btn-primary bg-gradient-aurora border-0 rounded-pill w-100 py-3 tw-font-bold text-white">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

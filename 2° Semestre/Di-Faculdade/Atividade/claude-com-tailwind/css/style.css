@@ -1,0 +1,323 @@
+/* =========================================================
+   Aurora Estética — CSS próprio
+   Só entra aqui o que nem Bootstrap nem Tailwind resolvem bem:
+   tokens da marca, tema do Bootstrap via variáveis, header com
+   estado de rolagem, animações e pequenos detalhes visuais.
+   ========================================================= */
+
+/* ---------- 1. Tokens da marca + tema do Bootstrap ---------- */
+:root {
+  --aurora-50: #FFF1F6;
+  --aurora-100: #FFE0EC;
+  --aurora-300: #FF94BC;
+  --aurora-600: #C2185B;
+  --aurora-700: #9C1149;
+  --aurora-900: #3B0A2A;
+  --sunset-300: #FFB199;
+  --sunset-400: #FF8A65;
+  --mint-300: #5EEAD4;
+
+  --header-h: 80px;
+
+  /* Bootstrap lê estas variáveis: assim os componentes dele herdam a marca */
+  --bs-body-font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bs-body-color: #3B0A2A;
+  --bs-body-color-rgb: 59, 10, 42;
+  --bs-heading-color: #3B0A2A;
+  --bs-primary: #C2185B;
+  --bs-primary-rgb: 194, 24, 91;
+  --bs-link-color-rgb: 156, 17, 73;
+  --bs-link-hover-color-rgb: 110, 12, 54;
+  --bs-border-radius: 0.75rem;
+  --bs-focus-ring-color: rgba(194, 24, 91, 0.3);
+  --bs-form-invalid-color: #B42318;
+  --bs-form-invalid-border-color: #B42318;
+  --bs-form-valid-color: #0F766E;
+  --bs-form-valid-border-color: #0F766E;
+}
+
+/* ---------- 2. Base ---------- */
+html {
+  /* Âncoras não ficam escondidas atrás do header fixo */
+  scroll-padding-top: var(--header-h);
+}
+
+::selection {
+  background: var(--aurora-100);
+  color: var(--aurora-900);
+}
+
+/* Foco visível e consistente em todo o site */
+:focus-visible {
+  outline: 3px solid var(--aurora-600);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 1100;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--aurora-900);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  color: #fff;
+}
+
+/* Texto com degradê (usado só em títulos grandes: contraste ≥ 3:1) */
+.text-gradient {
+  background: linear-gradient(100deg, var(--aurora-600) 10%, #C2410C 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- 3. Header / navbar ---------- */
+.site-header {
+  background-color: rgba(255, 241, 246, 0.85);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header .navbar {
+  --bs-navbar-padding-y: 1.1rem;
+  --bs-navbar-color: var(--aurora-900);
+  --bs-navbar-hover-color: var(--aurora-600);
+  --bs-navbar-active-color: var(--aurora-600);
+  --bs-navbar-nav-link-padding-x: 0.9rem;
+  --bs-navbar-toggler-border-color: rgba(59, 10, 42, 0.2);
+  --bs-navbar-toggler-focus-width: 0.2rem;
+  transition: padding 0.3s ease;
+}
+
+/* Estado aplicado pelo JS depois de rolar um pouco a página */
+.site-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 12px 30px -20px rgba(59, 10, 42, 0.5);
+}
+
+.site-header.is-scrolled .navbar {
+  --bs-navbar-padding-y: 0.55rem;
+}
+
+.site-header .nav-link {
+  position: relative;
+  font-weight: 600;
+}
+
+/* Sublinhado em degradê no link da página atual */
+.site-header .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0.2rem;
+  width: 2rem;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--aurora-600), var(--sunset-400));
+}
+
+@media (min-width: 992px) {
+  .site-header .nav-link.active::after {
+    left: 0.9rem;
+    right: 0.9rem;
+    width: auto;
+  }
+}
+
+.brand-mark {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: conic-gradient(from 200deg, var(--aurora-600), var(--sunset-400), var(--mint-300), var(--aurora-600));
+  box-shadow: inset 0 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+/* ---------- 4. Hero e cabeçalhos de página ---------- */
+.hero-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.45;
+  pointer-events: none;
+  animation: blob-float 14s ease-in-out infinite alternate;
+}
+
+.hero-blob--1 {
+  width: 420px;
+  height: 420px;
+  top: -140px;
+  right: -120px;
+  background: var(--aurora-300);
+}
+
+.hero-blob--2 {
+  width: 360px;
+  height: 360px;
+  bottom: -160px;
+  left: -140px;
+  background: var(--sunset-300);
+  animation-delay: -5s;
+}
+
+.hero-blob--3 {
+  width: 220px;
+  height: 220px;
+  top: 40%;
+  left: 45%;
+  background: var(--mint-300);
+  opacity: 0.25;
+  animation-delay: -9s;
+}
+
+@keyframes blob-float {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to   { transform: translate3d(30px, -25px, 0) scale(1.08); }
+}
+
+/* Moldura orgânica da foto principal */
+.hero-photo {
+  border-radius: 46% 54% 42% 58% / 52% 40% 60% 48%;
+}
+
+/* ---------- 5. Componentes do Bootstrap com a cara da marca ---------- */
+.accordion {
+  --bs-accordion-border-color: rgba(59, 10, 42, 0.12);
+  --bs-accordion-border-radius: 1rem;
+  --bs-accordion-inner-border-radius: calc(1rem - 1px);
+  --bs-accordion-btn-padding-y: 1.15rem;
+  --bs-accordion-btn-color: var(--aurora-900);
+  --bs-accordion-active-color: var(--aurora-700);
+  --bs-accordion-active-bg: var(--aurora-50);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(194, 24, 91, 0.25);
+  --bs-accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%239C1149' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='M2 5L8 11L14 5'/%3e%3c/svg%3e");
+}
+
+.accordion-button {
+  font-weight: 700;
+}
+
+.modal {
+  --bs-modal-border-radius: 1.5rem;
+  --bs-modal-inner-border-radius: calc(1.5rem - 1px);
+  --bs-modal-border-color: transparent;
+  --bs-modal-header-border-color: rgba(59, 10, 42, 0.08);
+  --bs-modal-footer-border-color: rgba(59, 10, 42, 0.08);
+}
+
+.form-control,
+.form-select {
+  --bs-border-color: rgba(59, 10, 42, 0.2);
+  padding: 0.8rem 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--aurora-600);
+  box-shadow: 0 0 0 0.25rem rgba(194, 24, 91, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: var(--aurora-600);
+  border-color: var(--aurora-600);
+}
+
+/* Indicadores do carrossel em linha, abaixo do depoimento */
+.testimonial-carousel .carousel-indicators {
+  position: static;
+  margin: 2rem 0 0;
+  gap: 0.5rem;
+}
+
+.testimonial-carousel .carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--aurora-600);
+  opacity: 0.3;
+}
+
+.testimonial-carousel .carousel-indicators .active {
+  width: 32px;
+  border-radius: 6px;
+  opacity: 1;
+}
+
+/* ---------- 6. Animação de entrada (ativada pelo JS) ---------- */
+/* Só esconde se o JS estiver ativo: sem JS, o conteúdo aparece normalmente */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- 7. Botão "voltar ao topo" ---------- */
+.back-to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1030;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--aurora-600);
+  color: #fff;
+  box-shadow: 0 14px 30px -12px rgba(194, 24, 91, 0.7);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s, background-color 0.2s;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.back-to-top:hover {
+  background: var(--aurora-700);
+}
+
+/* ---------- 8. Movimento reduzido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-blob { animation: none; }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .site-header,
+  .site-header .navbar,
+  .back-to-top {
+    transition: none;
+  }
+
+  /* Cancela o "levantar" dos cards no hover */
+  .hover-lift:hover {
+    transform: none !important;
+  }
+}

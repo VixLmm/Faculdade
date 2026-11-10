@@ -1,0 +1,52 @@
+-- BD2 - 2º Bim - Atividade de SQL - Exercícios de DML - Select - Queries dificuldade alta
+-- Fazer um plano de execução estimado para a query apresentada a seguir:
+
+SELECT NUMERO,
+       DATA,
+       TOTAL_FATURA AS TOTAL,
+       NOME AS CLIENTE,
+       CNPF,
+       CNPJ
+FROM PEDIDO JOIN
+     VIEW_CLIENTE ON CODIGO_CLI=CODIGO
+WHERE TOTAL_FATURA < 10000;
+
+-- a. Executar e apresentar a análise do plano de execução da query.
+-- RESOLUÇÃO:
+EXPLAIN PLAN FOR
+SELECT NUMERO,
+       DATA,
+       TOTAL_FATURA AS TOTAL,
+       NOME AS CLIENTE,
+       CNPF,
+       CNPJ
+FROM PEDIDO JOIN
+     VIEW_CLIENTE ON CODIGO_CLI=CODIGO
+WHERE TOTAL_FATURA < 10000;
+
+SELECT * FROM TABLE(DBMS_XPLAN.DISPLAY);
+
+-- b. Apresente uma proposta para otimizar a execução query.
+-- RESPOSTA:
+CREATE INDEX IDX_PEDIDO_TOTAL_FATURA ON PEDIDO (TOTAL_FATURA);
+CREATE INDEX IDX_PEDIDO_CODIGO_CLI   ON PEDIDO (CODIGO_CLI);
+EXEC DBMS_STATS.GATHER_TABLE_STATS(USER, 'PEDIDO');
+
+-- c. Executar e apresentar a análise do plano de execução com a proposta
+-- apresentada no item b.
+-- RESOLUÇÃO:
+EXPLAIN PLAN FOR
+SELECT P.NUMERO, P.DATA, P.TOTAL_FATURA AS TOTAL,
+       C.NOME AS CLIENTE, PF.CNPF, PJ.CNPJ
+  FROM PEDIDO P
+  JOIN CLIENTE C   ON C.CODIGO = P.CODIGO_CLI
+  LEFT JOIN PF     ON PF.CODIGO_CLI = C.CODIGO
+  LEFT JOIN PJ     ON PJ.CODIGO_CLI = C.CODIGO
+ WHERE P.TOTAL_FATURA < 10000;
+
+SELECT * FROM TABLE(DBMS_XPLAN.DISPLAY);
+
+-- d. Em termos de custos, qual foi o ganho obtido com sua estratégia de
+-- otimização.
+-- RESPOSTA:
+-- Ganho (%) = (Custo_original - Custo_otimizado) / Custo_original * 100

@@ -1,0 +1,25 @@
+RECONSTRUÇÃO PASSO A PASSO – Aurora Estética (versão Claude, sem framework)
+
+codigo_por_etapa/etapa1 ... etapa8
+  Cada pasta é um site que abre sozinho: dê dois cliques em index.html.
+  Cada etapa = a anterior + uma camada nova. Compare uma pasta com a seguinte
+  (com um programa de comparar arquivos) para ver exatamente o que mudou.
+
+  etapa1  só HTML, sem CSS e sem JS
+  etapa2  CSS ligado: tokens (variáveis), reset e base (tipografia, cores)
+  etapa3  layout: container, grade de cards, cabeçalho e menu (desktop)
+  etapa4  componentes: botões, hero, cards, passos, carrossel, FAQ, CTA, formulário, modal, rodapé
+  etapa5  responsivo: media queries (celular x desktop)
+  etapa6  tema escuro automático e pelo botão (CSS)
+  etapa7  JavaScript: menu, tema, animação, carrossel, modal, voltar ao topo
+  etapa8  páginas sobre.html e contato.html + formulário com validação (versão final)
+
+prints_de_referencia/
+  Capturas minhas, só para você saber o que DEVE aparecer em cada etapa.
+  As imagens externas (placehold.co) foram trocadas por um quadrado rosa nas capturas.
+  Para o relatório, tire SEUS prints abrindo cada pasta no navegador (F12, modo celular, 375 px).
+
+Avisos honestos:
+  - Nas etapas 1 a 7 os links Sobre/Contato não funcionam (as páginas só existem na etapa 8).
+  - No celular o menu só abre a partir da etapa 7 (é o JavaScript que abre).
+  - A etapa 8 é idêntica à versão final gerada pela IA (confirmei por comparação de arquivos).

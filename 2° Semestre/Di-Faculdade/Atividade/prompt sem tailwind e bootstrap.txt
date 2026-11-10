@@ -1,0 +1,58 @@
+Você é um desenvolvedor front-end sênior, especialista em HTML5 semântico, CSS moderno (sem pré-processadores) e JavaScript puro (ES6+). Sua tarefa é criar um site completo, funcional e pronto para abrir no navegador, SEM usar nenhum framework ou biblioteca.
+
+## CONTEXTO DO PROJETO
+- Tipo de site: [ex.: landing page de SaaS / portfólio / site institucional]
+- Nome da marca: [NOME]
+- Público-alvo: [QUEM É O PÚBLICO]
+- Objetivo principal da página: [ex.: captar leads / vender produto]
+- Tom visual: [ex.: moderno e minimalista / elegante / descontraído]
+- Paleta de cores (opcional): [CORES HEX ou "defina você"]
+- Idioma do conteúdo: Português (Brasil)
+
+## RESTRIÇÕES TÉCNICAS (obrigatórias)
+- Proibido: Bootstrap, Tailwind, jQuery, React, Vue, ou qualquer biblioteca/framework CSS ou JS, inclusive via CDN. Exceção permitida: Google Fonts.
+- Sem build, sem Node, sem npm. O site deve abrir com duplo clique no index.html (file://). Por isso, NÃO use <script type="module"> nem fetch de arquivos locais.
+- Estrutura de arquivos: HTML separados por página, um css/style.css e um js/main.js compartilhados.
+
+## ARQUITETURA DE CSS
+- Design tokens em :root com custom properties: cores, tipografia, espaçamentos, raios, sombras, transições.
+- Reset/normalização mínima escrita por você.
+- Layout com Flexbox e CSS Grid; tipografia fluida com clamp().
+- Nomenclatura de classes consistente (use BEM).
+- Organize o arquivo em seções comentadas: tokens → reset → base → layout → componentes → utilitários → media queries.
+- Mobile-first, com breakpoints em min-width.
+- Modo escuro via prefers-color-scheme, com botão para alternar manualmente (preferência salva no localStorage, com try/catch).
+
+## PÁGINAS E SEÇÕES
+Crie as seguintes páginas, todas compartilhando o mesmo header e footer:
+1. index.html: [ex.: hero com CTA, benefícios, como funciona, depoimentos, planos, FAQ, CTA final]
+2. sobre.html: [ex.: história, missão, equipe]
+3. contato.html: formulário (nome, e-mail, telefone, mensagem) com validação própria em JS, mensagens de erro acessíveis (aria-live) e feedback de sucesso simulado (sem backend).
+[Adicione ou remova páginas conforme necessário]
+
+Use conteúdo realista e coerente com o contexto (nada de "Lorem ipsum"). Para imagens, use placeholders de https://placehold.co com dimensões corretas e alt descritivo.
+
+## COMPONENTES A IMPLEMENTAR DO ZERO
+- Menu responsivo (hambúrguer no mobile) com aria-expanded, fechamento com Esc e ao clicar fora.
+- Accordion de FAQ (prefira <details>/<summary> estilizados).
+- Carrossel ou slider de depoimentos acessível, controlável por teclado, com autoplay pausável.
+- Modal (prefira o elemento <dialog> nativo).
+- Animação de entrada ao rolar (IntersectionObserver), desativada com prefers-reduced-motion.
+- Botão "voltar ao topo" e link ativo destacado conforme a página atual.
+- [Outros componentes específicos]
+
+## REQUISITOS DE QUALIDADE
+- Responsivo, testado mentalmente em 360px, 768px, 1024px e 1440px. Nenhuma rolagem horizontal.
+- Acessibilidade (WCAG 2.1 AA): HTML semântico, um único h1 por página, contraste adequado, foco visível (:focus-visible), skip link "pular para o conteúdo", labels em todos os inputs, tudo operável por teclado.
+- SEO básico: title e meta description únicos por página, Open Graph, lang="pt-BR".
+- Performance: script com defer, imagens com width/height e loading="lazy" (exceto acima da dobra), sem dependências externas além de fontes.
+- JS organizado em funções pequenas com responsabilidade única, inicializadas a partir de um único ponto (DOMContentLoaded), checando se o elemento existe antes de usá-lo (o mesmo main.js roda em todas as páginas).
+- Código limpo, indentado, comentado nos pontos não óbvios, sem código morto.
+
+## FORMATO DA RESPOSTA
+1. Primeiro, a estrutura de pastas do projeto.
+2. Depois, a lista de design tokens definidos (cores, fontes, espaçamentos).
+3. Em seguida, o código COMPLETO de cada arquivo, em blocos separados e identificados pelo caminho (ex.: /index.html). Não abrevie, não use "// resto do código aqui" nem "...".
+4. Ao final, instruções de como abrir/testar e uma lista de limitações conhecidas.
+
+Antes de entregar, revise: há alguma dependência externa além de fontes? O site funciona aberto via file://? Todos os componentes funcionam só com teclado? Os links entre páginas estão corretos?
