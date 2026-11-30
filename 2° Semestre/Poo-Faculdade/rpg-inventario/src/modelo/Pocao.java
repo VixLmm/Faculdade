@@ -10,13 +10,8 @@ public class Pocao extends Item {
     }
 
     @Override
-    public String getTipo() {
-        return "Poção";
-    }
-
-    @Override
-    public String getRotuloAtributo() {
-        return "Cura (HP)";
+    public TipoItem getTipo() {
+        return TipoItem.POCAO;
     }
 
     @Override

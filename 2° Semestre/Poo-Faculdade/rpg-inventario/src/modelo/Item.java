@@ -6,10 +6,13 @@ package modelo;
  */
 public abstract class Item {
 
+    public static final int TAMANHO_MAXIMO_NOME = 40;
+
     private final int id;
     private String nome;
     private double peso;
     private int valor;
+    private boolean raro;
 
     protected Item(int id, String nome, double peso, int valor) {
         this.id = id;
@@ -30,7 +33,15 @@ public abstract class Item {
         if (nome == null || nome.isBlank()) {
             throw new IllegalArgumentException("O nome não pode ser vazio.");
         }
-        this.nome = nome.trim();
+        String limpo = nome.trim();
+        if (limpo.length() > TAMANHO_MAXIMO_NOME) {
+            throw new IllegalArgumentException("O nome pode ter no máximo " + TAMANHO_MAXIMO_NOME + " caracteres.");
+        }
+        // ';' separa os campos do arquivo CSV; quebra de linha quebraria o registro.
+        if (limpo.indexOf(';') >= 0 || limpo.indexOf('\n') >= 0 || limpo.indexOf('\r') >= 0) {
+            throw new IllegalArgumentException("O nome não pode conter ponto e vírgula (;) nem quebra de linha.");
+        }
+        this.nome = limpo;
     }
 
     public double getPeso() {
@@ -38,8 +49,8 @@ public abstract class Item {
     }
 
     public void setPeso(double peso) {
-        if (peso < 0) {
-            throw new IllegalArgumentException("O peso não pode ser negativo.");
+        if (Double.isNaN(peso) || Double.isInfinite(peso) || peso < 0) {
+            throw new IllegalArgumentException("O peso deve ser um número maior ou igual a zero.");
         }
         this.peso = peso;
     }
@@ -55,24 +66,23 @@ public abstract class Item {
         this.valor = valor;
     }
 
-    /** Nome do tipo do item (ex.: "Arma"). */
-    public abstract String getTipo();
+    public boolean isRaro() {
+        return raro;
+    }
+
+    public void setRaro(boolean raro) {
+        this.raro = raro;
+    }
+
+    /** Tipo do item (Arma, Armadura ou Poção). */
+    public abstract TipoItem getTipo();
 
     /** Descrição do atributo específico do subtipo (ex.: "Dano: 12"). */
     public abstract String getDetalhe();
 
-    /** Rótulo do atributo específico, usado nos menus (ex.: "Dano"). */
-    public abstract String getRotuloAtributo();
-
-    /** Valor atual do atributo específico. */
+    /** Valor atual do atributo específico (dano, defesa ou cura). */
     public abstract int getAtributo();
 
-    /** Altera o atributo específico, com validação própria do subtipo. */
+    /** Altera o atributo específico, com a validação própria do subtipo. */
     public abstract void setAtributo(int atributo);
-
-    @Override
-    public String toString() {
-        return String.format("[%d] %-10s | %-20s | %6.2f kg | %5d moedas | %s",
-                id, getTipo(), nome, peso, valor, getDetalhe());
-    }
 }

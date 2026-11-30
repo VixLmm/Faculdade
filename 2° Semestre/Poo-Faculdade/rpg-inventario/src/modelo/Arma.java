@@ -10,13 +10,8 @@ public class Arma extends Item {
     }
 
     @Override
-    public String getTipo() {
-        return "Arma";
-    }
-
-    @Override
-    public String getRotuloAtributo() {
-        return "Dano";
+    public TipoItem getTipo() {
+        return TipoItem.ARMA;
     }
 
     @Override
